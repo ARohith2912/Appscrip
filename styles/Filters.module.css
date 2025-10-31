@@ -1,0 +1,12 @@
+.filters {
+  background: white;
+  padding: 15px;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Filters.module.css */
+.filterTitle {
+  font-size: 20px;
+  font-weight: bold;
+}
